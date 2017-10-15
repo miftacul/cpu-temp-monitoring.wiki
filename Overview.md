@@ -1,0 +1,1 @@
+This is a shell script that used to monitor the CPU Temperature. It use the package lm_sensor to help monitor the system in Linux.
